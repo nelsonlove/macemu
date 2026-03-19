@@ -6,6 +6,10 @@
 
 # Mac OS X metadata
 *.DS_Store
+
+# Xcode user data
+xcuserdata/
+*.xcworkspace/
 BasiliskII/src/uae_cpu/build68k
 BasiliskII/src/uae_cpu/cpudefs.cpp
 BasiliskII/src/uae_cpu/cpuemu.cpp
