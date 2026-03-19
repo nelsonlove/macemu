@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5239405D2DB8BA4A0043C52D /* libmpfr.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5239405C2DB8BA4A0043C52D /* libmpfr.a */; };
+		5239405F2DB8BA5E0043C52D /* libgmp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5239405E2DB8BA5E0043C52D /* libgmp.a */; };
+		523940682DB8F7070043C52D /* libSDL2-2.0.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 523940672DB8F7070043C52D /* libSDL2-2.0.0.dylib */; };
 		5D5C3B0A24B2DF3500CDAB41 /* bincue.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 5D5C3B0924B2DF3400CDAB41 /* bincue.cpp */; };
 		752F26F91F240E51001032B4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 752F26F81F240E51001032B4 /* Foundation.framework */; };
 		752F26FB1F240E69001032B4 /* IOKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 752F26FA1F240E69001032B4 /* IOKit.framework */; };
@@ -74,10 +77,8 @@
 		E413D93220D260BC00E437D8 /* if.c in Sources */ = {isa = PBXBuildFile; fileRef = E413D91E20D260BC00E437D8 /* if.c */; };
 		E413D93320D260BC00E437D8 /* cksum.c in Sources */ = {isa = PBXBuildFile; fileRef = E413D91F20D260BC00E437D8 /* cksum.c */; };
 		E413D93420D260BC00E437D8 /* tcp_output.c in Sources */ = {isa = PBXBuildFile; fileRef = E413D92020D260BC00E437D8 /* tcp_output.c */; };
-		E413D93620D260DA00E437D8 /* SDL2.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E413D93520D260DA00E437D8 /* SDL2.framework */; };
 		E413D93820D2613500E437D8 /* ether_unix.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E413D93720D2613500E437D8 /* ether_unix.cpp */; };
 		E413D93A20D2614E00E437D8 /* extfs_macosx.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E413D93920D2614E00E437D8 /* extfs_macosx.cpp */; };
-		E4150D1420D559800077C51A /* SDL2.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = E4150D1320D559800077C51A /* SDL2.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		E416BEE82410AA4E00751E6D /* runtool.c in Sources */ = {isa = PBXBuildFile; fileRef = E416BEE72410AA4E00751E6D /* runtool.c */; };
 		E416BEEA2410AA9800751E6D /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E416BEE92410AA9800751E6D /* Security.framework */; };
 		E416BEED2410AE0900751E6D /* etherhelpertool in Resources */ = {isa = PBXBuildFile; fileRef = E416BEEC2410AE0000751E6D /* etherhelpertool */; };
@@ -125,7 +126,6 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				E4150D1420D559800077C51A /* SDL2.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -133,6 +133,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		5239405C2DB8BA4A0043C52D /* libmpfr.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libmpfr.a; path = /opt/homebrew/Cellar/mpfr/4.2.2/lib/libmpfr.a; sourceTree = "<absolute>"; };
+		5239405E2DB8BA5E0043C52D /* libgmp.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libgmp.a; path = /opt/homebrew/Cellar/gmp/6.3.0/lib/libgmp.a; sourceTree = "<absolute>"; };
+		523940672DB8F7070043C52D /* libSDL2-2.0.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libSDL2-2.0.0.dylib"; path = "../../../../../../../opt/homebrew/Cellar/sdl2/2.32.4/lib/libSDL2-2.0.0.dylib"; sourceTree = "<group>"; };
 		5D5C3B0924B2DF3400CDAB41 /* bincue.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = bincue.cpp; path = ../bincue.cpp; sourceTree = "<group>"; };
 		5D5C3B0B24B2DF4200CDAB41 /* bincue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = bincue.h; sourceTree = "<group>"; };
 		5DDE95122255D075004D0E79 /* AudioBackEnd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AudioBackEnd.h; sourceTree = "<group>"; };
@@ -306,10 +309,8 @@
 		E413D91E20D260BC00E437D8 /* if.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = if.c; sourceTree = "<group>"; };
 		E413D91F20D260BC00E437D8 /* cksum.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = cksum.c; sourceTree = "<group>"; };
 		E413D92020D260BC00E437D8 /* tcp_output.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = tcp_output.c; sourceTree = "<group>"; };
-		E413D93520D260DA00E437D8 /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SDL2.framework; path = /Library/Frameworks/SDL2.framework; sourceTree = "<group>"; };
 		E413D93720D2613500E437D8 /* ether_unix.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = ether_unix.cpp; sourceTree = "<group>"; };
 		E413D93920D2614E00E437D8 /* extfs_macosx.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = extfs_macosx.cpp; sourceTree = "<group>"; };
-		E4150D1320D559800077C51A /* SDL2.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SDL2.framework; path = /Library/Frameworks/SDL2.framework; sourceTree = "<group>"; };
 		E416BEE72410AA4E00751E6D /* runtool.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = runtool.c; sourceTree = "<group>"; };
 		E416BEE92410AA9800751E6D /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
 		E416BEEB2410AB0E00751E6D /* etherhelpertool.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = etherhelpertool.c; sourceTree = "<group>"; };
@@ -326,7 +327,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E413D93620D260DA00E437D8 /* SDL2.framework in Frameworks */,
+				523940682DB8F7070043C52D /* libSDL2-2.0.0.dylib in Frameworks */,
+				5239405F2DB8BA5E0043C52D /* libgmp.a in Frameworks */,
+				5239405D2DB8BA4A0043C52D /* libmpfr.a in Frameworks */,
 				E416BEEA2410AA9800751E6D /* Security.framework in Frameworks */,
 				756C1B391F25306A00620917 /* AppKit.framework in Frameworks */,
 				752F26FB1F240E69001032B4 /* IOKit.framework in Frameworks */,
@@ -390,9 +393,9 @@
 		752F26F71F240E51001032B4 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				523940672DB8F7070043C52D /* libSDL2-2.0.0.dylib */,
 				E447066C25D8FCB400EA2C14 /* Metal.framework */,
 				E416BEE92410AA9800751E6D /* Security.framework */,
-				E413D93520D260DA00E437D8 /* SDL2.framework */,
 				756C1B381F25306A00620917 /* AppKit.framework */,
 				752F26FA1F240E69001032B4 /* IOKit.framework */,
 				752F26F81F240E51001032B4 /* Foundation.framework */,
@@ -411,9 +414,10 @@
 		7539DFA91F23B17E006B2DF2 = {
 			isa = PBXGroup;
 			children = (
+				5239405C2DB8BA4A0043C52D /* libmpfr.a */,
+				5239405E2DB8BA5E0043C52D /* libgmp.a */,
 				E45769A82643A65B0063BAF1 /* uae_cpu.xcodeproj */,
 				E45769B52643A6740063BAF1 /* uae_cpu_2021.xcodeproj */,
-				E4150D1320D559800077C51A /* SDL2.framework */,
 				7539E1E41F23B25E006B2DF2 /* src */,
 				753252FF1F535E5D0024025B /* generated src */,
 				7539DFB31F23B17E006B2DF2 /* Products */,
@@ -1040,6 +1044,9 @@
 					../uae_cpu_2021,
 					../Unix,
 					../slirp,
+					"/opt/homebrew/Cellar/gmp/6.3.0/include/**",
+					"/opt/homebrew/Cellar/mpfr/4.2.2/include/**",
+					"/opt/homebrew/opt/sdl2/include/**",
 				);
 				"HEADER_SEARCH_PATHS[arch=x86_64]" = (
 					/Library/Frameworks/SDL2.framework/Headers,
@@ -1051,8 +1058,14 @@
 				);
 				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
 				INSTALL_PATH = "$(HOME)/Applications";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
-				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks /opt/homebrew/opt/gmp/lib\n/opt/homebrew/opt/mpfr/lib /opt/homebrew/opt/mpfr/lib";
+				LIBRARY_SEARCH_PATHS = (
+					/usr/local/lib,
+					/opt/homebrew/Cellar/gmp/6.3.0/lib,
+					/opt/homebrew/Cellar/mpfr/4.2.2/lib,
+					/opt/homebrew/Cellar/sdl2/2.32.4/lib,
+					/opt/homebrew/opt/sdl2/lib,
+				);
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
 				ONLY_ACTIVE_ARCH = NO;
 				OTHER_CFLAGS = "-fwrapv";
@@ -1125,6 +1138,9 @@
 					../uae_cpu_2021,
 					../Unix,
 					../slirp,
+					"/opt/homebrew/Cellar/gmp/6.3.0/include/**",
+					"/opt/homebrew/Cellar/mpfr/4.2.2/include/**",
+					"/opt/homebrew/opt/sdl2/include/**",
 				);
 				"HEADER_SEARCH_PATHS[arch=x86_64]" = (
 					/Library/Frameworks/SDL2.framework/Headers,
@@ -1136,8 +1152,14 @@
 				);
 				INFOPLIST_FILE = "$(SRCROOT)/Info.plist";
 				INSTALL_PATH = "$(HOME)/Applications";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
-				LIBRARY_SEARCH_PATHS = /usr/local/lib;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks /opt/homebrew/opt/gmp/lib\n/opt/homebrew/opt/mpfr/lib /opt/homebrew/opt/mpfr/lib";
+				LIBRARY_SEARCH_PATHS = (
+					/usr/local/lib,
+					/opt/homebrew/Cellar/gmp/6.3.0/lib,
+					/opt/homebrew/Cellar/mpfr/4.2.2/lib,
+					/opt/homebrew/Cellar/sdl2/2.32.4/lib,
+					/opt/homebrew/opt/sdl2/lib,
+				);
 				MACOSX_DEPLOYMENT_TARGET = 10.13;
 				OTHER_CFLAGS = "-fwrapv";
 				OTHER_LDFLAGS = "";

@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		523940642DB8BC320043C52D /* libgmp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 523940632DB8BC320043C52D /* libgmp.a */; };
+		523940662DB8BC350043C52D /* libmpfr.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 523940652DB8BC350043C52D /* libmpfr.a */; };
 		E41D7AAA2642C070005E8093 /* basilisk_glue.cpp in Sources */ = {isa = PBXBuildFile; fileRef = E41D7AA82642C070005E8093 /* basilisk_glue.cpp */; };
 		E41D7AAE2642C07C005E8093 /* cpu_emulation.h in Headers */ = {isa = PBXBuildFile; fileRef = E41D7AAC2642C07C005E8093 /* cpu_emulation.h */; };
 		E41D7AAF2642C07C005E8093 /* cpummu.h in Headers */ = {isa = PBXBuildFile; fileRef = E41D7AAD2642C07C005E8093 /* cpummu.h */; };
@@ -39,6 +41,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		523940602DB8BC270043C52D /* libmpfr.6.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libmpfr.6.dylib; path = /opt/homebrew/Cellar/mpfr/4.2.2/lib/libmpfr.6.dylib; sourceTree = "<absolute>"; };
+		523940632DB8BC320043C52D /* libgmp.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libgmp.a; path = ../../../../../../../opt/homebrew/Cellar/gmp/6.3.0/lib/libgmp.a; sourceTree = "<group>"; };
+		523940652DB8BC350043C52D /* libmpfr.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; name = libmpfr.a; path = ../../../../../../../opt/homebrew/Cellar/mpfr/4.2.2/lib/libmpfr.a; sourceTree = "<group>"; };
 		E41D7AA12642C004005E8093 /* libuae_cpu_arm64.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libuae_cpu_arm64.a; sourceTree = BUILT_PRODUCTS_DIR; };
 		E41D7AA82642C070005E8093 /* basilisk_glue.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = basilisk_glue.cpp; path = ../uae_cpu_2021/basilisk_glue.cpp; sourceTree = "<group>"; };
 		E41D7AAC2642C07C005E8093 /* cpu_emulation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = cpu_emulation.h; path = ../uae_cpu_2021/cpu_emulation.h; sourceTree = "<group>"; };
@@ -77,15 +82,27 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				523940642DB8BC320043C52D /* libgmp.a in Frameworks */,
+				523940662DB8BC350043C52D /* libmpfr.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		523940622DB8BC320043C52D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				523940652DB8BC350043C52D /* libmpfr.a */,
+				523940632DB8BC320043C52D /* libgmp.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		E41D7A982642C004005E8093 = {
 			isa = PBXGroup;
 			children = (
+				523940602DB8BC270043C52D /* libmpfr.6.dylib */,
 				E41D7AA82642C070005E8093 /* basilisk_glue.cpp */,
 				E41D7AC32642C08E005E8093 /* fpu */,
 				E41D7AAC2642C07C005E8093 /* cpu_emulation.h */,
@@ -100,6 +117,7 @@
 				E41D7AB82642C087005E8093 /* spcflags.h */,
 				E41D7AB92642C087005E8093 /* table68k */,
 				E4FC274B2642C44A00C64E21 /* generated */,
+				523940622DB8BC320043C52D /* Frameworks */,
 				E41D7AA22642C004005E8093 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -375,6 +393,13 @@
 					../MacOSX,
 					../uae_cpu_2021,
 					../Unix,
+					"/opt/homebrew/Cellar/gmp/6.3.0/include/**",
+					"/opt/homebrew/Cellar/mpfr/4.2.2/include/**",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"/opt/homebrew/Cellar/mpfr/4.2.2/lib/**",
+					"/opt/homebrew/Cellar/gmp/6.3.0/lib/**",
 				);
 				OTHER_CFLAGS = "-fwrapv";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -395,6 +420,13 @@
 					../MacOSX,
 					../uae_cpu_2021,
 					../Unix,
+					"/opt/homebrew/Cellar/gmp/6.3.0/include/**",
+					"/opt/homebrew/Cellar/mpfr/4.2.2/include/**",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"/opt/homebrew/Cellar/mpfr/4.2.2/lib/**",
+					"/opt/homebrew/Cellar/gmp/6.3.0/lib/**",
 				);
 				OTHER_CFLAGS = "-fwrapv";
 				PRODUCT_NAME = "$(TARGET_NAME)";
