@@ -60,6 +60,15 @@ B2ScreenView *sharedScreenView = nil;
     [self addVideoMode:CGSizeMake(832, 624) to:videoModes];
     [self addVideoMode:CGSizeMake(1024, 768) to:videoModes];
     
+    //
+    // iPad mini 6 (2266 × 1488 px, scale = 2 → 1133 × 744 pt)
+    // Portrait, keyboard showing  ─ roughly 187 pt eaten by the keyboard
+    [self addVideoMode:CGSizeMake(372, 379) to:videoModes];
+    // Portrait, full height
+    [self addVideoMode:CGSizeMake(372, 566) to:videoModes];
+    // Landscape, full height  ─ trim ~10 pt for the status/gesture bar
+    [self addVideoMode:CGSizeMake(566, 362) to:videoModes];
+    
     // custom size
     CGSize customSize = CGSizeFromString([defaults valueForKey:@"videoSize"]);
     _hasCustomVideoMode = [self addVideoMode:customSize to:videoModes];

@@ -854,7 +854,7 @@
 			attributes = {
 				CLASSPREFIX = B2;
 				LastUpgradeCheck = 1000;
-				ORGANIZATIONNAME = namedfork;
+				ORGANIZATIONNAME = "";
 				TargetAttributes = {
 					284E59082744341800E014B9 = {
 						CreatedOnToolsVersion = 13.1;
@@ -862,7 +862,7 @@
 						ProvisioningStyle = Automatic;
 					};
 					2898F44D18CB719600FE7806 = {
-						DevelopmentTeam = UJXNDZ5TNU;
+						DevelopmentTeam = VH9GU6GED8;
 						SystemCapabilities = {
 							com.apple.iCloud = {
 								enabled = 0;
@@ -1251,6 +1251,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				DEVELOPMENT_TEAM = VH9GU6GED8;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "BasiliskII/BasiliskII-Prefix.pch";
 				GCC_STRICT_ALIASING = NO;
@@ -1263,10 +1264,12 @@
 					"$(SRCROOT)/../slirp",
 				);
 				INFOPLIST_FILE = "BasiliskII/BasiliskII-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				ONLY_ACTIVE_ARCH = YES;
 				OTHER_CFLAGS = "";
 				PRODUCT_BUNDLE_IDENTIFIER = "net.namedfork.${PRODUCT_NAME:rfc1034identifier}";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = love.nelson.BasiliskII;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -1280,6 +1283,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				DEVELOPMENT_TEAM = VH9GU6GED8;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "BasiliskII/BasiliskII-Prefix.pch";
 				GCC_STRICT_ALIASING = NO;
@@ -1292,10 +1296,12 @@
 					"$(SRCROOT)/../slirp",
 				);
 				INFOPLIST_FILE = "BasiliskII/BasiliskII-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				ONLY_ACTIVE_ARCH = YES;
 				OTHER_CFLAGS = "";
 				PRODUCT_BUNDLE_IDENTIFIER = "net.namedfork.${PRODUCT_NAME:rfc1034identifier}";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = love.nelson.BasiliskII;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				TARGETED_DEVICE_FAMILY = "1,2";

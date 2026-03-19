@@ -107,6 +107,8 @@ typedef uae_u32 uaecptr;
 /* Timing functions */
 extern uint64 GetTicks_usec(void);
 extern void Delay_usec(uint32 usec);
+#define PRECISE_TIMING 1
+#define PRECISE_TIMING_MACH 1
 
 /* Spinlocks */
 typedef OSSpinLock spinlock_t;
